@@ -410,7 +410,7 @@ CareFlow-HMS/
 ├── pom.xml
 └── README.md
 ```
-
+Demo link: https://hospital-management-system-production-67abcade.up.railway.app/
 ---
 
 ## 🎯 Project Objectives
